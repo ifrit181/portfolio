@@ -45,7 +45,7 @@
 
 В SQL трёхзначная логика. Для проверки на NULL используют `IS NULL`.
 
-📖 [01-sql-basics.md](01-sql-basics.md) → [раздел 5 «NULL — главная ловушка»](01-sql-basics.md#основные-операторы)
+📖 [01-sql-basics.md](01-sql-basics.md) → [раздел 7, подраздел «COALESCE и NULLIF»](01-sql-basics.md#coalesce-и-nullif)
 </quiz>
 
 <quiz>
@@ -80,7 +80,7 @@
 
 `%` — любое количество символов, `_` — один символ.
 
-📖 [01-sql-basics.md](01-sql-basics.md) → [раздел 3.1 «Основные операторы»](01-sql-basics.md#основные-операторы)
+📖 [01-sql-basics.md](01-sql-basics.md) → [раздел 3, таблица «Основные операторы»](01-sql-basics.md#основные-операторы)
 </quiz>
 
 <quiz>
@@ -91,7 +91,7 @@
 - [ ] Всегда `'не указан'`
 - [ ] Ошибку, если `phone` = NULL
 
-📖 [01-sql-basics.md](01-sql-basics.md) → [раздел 5 «COALESCE и NULLIF»](01-sql-basics.md#coalesce-и-nullif)
+📖 [01-sql-basics.md](01-sql-basics.md) → [раздел 7, подраздел «COALESCE и NULLIF»](01-sql-basics.md#coalesce-и-nullif)
 </quiz>
 
 <quiz>
@@ -107,7 +107,7 @@
 
 ---
 
-## SQL: JOIN
+## <a id="sql-join">SQL: JOIN</a>
 
 📖 **Перечитать:** [02-sql-joins.md](02-sql-joins.md)
 
@@ -130,7 +130,7 @@
 - [ ] `SELECT u.id FROM users WHERE id NOT IN (SELECT user_id FROM orders);`
 - [ ] `SELECT u.id FROM users CROSS JOIN orders;`
 
-📖 [02-sql-joins.md](02-sql-joins.md) → [раздел 5.1 «Анти-джойн»](02-sql-joins.md#4-left-join)
+📖 [02-sql-joins.md](02-sql-joins.md) → [раздел 4 «LEFT JOIN», пример анти-джойна](02-sql-joins.md#4-left-join)
 </quiz>
 
 <quiz>
@@ -141,7 +141,7 @@
 - [ ] Запрос вернёт ошибку
 - [ ] Появятся дубли
 
-📖 [02-sql-joins.md](02-sql-joins.md) → [раздел 9 «ON vs WHERE»](02-sql-joins.md#10-типичные-ошибки)
+📖 [02-sql-joins.md](02-sql-joins.md) → [раздел 10 «Типичные ошибки», строка про WHERE](02-sql-joins.md#10-типичные-ошибки)
 </quiz>
 
 <quiz>
@@ -152,7 +152,7 @@
 - [ ] Ошибка синтаксиса
 - [ ] Ускорение запроса
 
-📖 [02-sql-joins.md](02-sql-joins.md) → [раздел 10 «Ловушка: размножение строк»](02-sql-joins.md#пример-ловушки-с-дублями)
+📖 [02-sql-joins.md](02-sql-joins.md) → [раздел 10, «Пример ловушки с дублями»](02-sql-joins.md#пример-ловушки-с-дублями)
 </quiz>
 
 <quiz>
@@ -215,7 +215,7 @@
 - [ ] `COUNT(*)` считает уникальные строки
 - [ ] `COUNT(email)` работает быстрее
 
-📖 [03-sql-aggregation.md](03-sql-aggregation.md) → [раздел 2 «COUNT(*) vs COUNT(col)»](03-sql-aggregation.md#1-агрегатные-функции)
+📖 [03-sql-aggregation.md](03-sql-aggregation.md) → [раздел 1 «Агрегатные функции», строка COUNT(*) vs COUNT(col)](03-sql-aggregation.md#1-агрегатные-функции)
 </quiz>
 
 <quiz>
@@ -226,7 +226,7 @@
 - [ ] В `ORDER BY`
 - [ ] В `GROUP BY`
 
-📖 [03-sql-aggregation.md](03-sql-aggregation.md) → [раздел 5 «HAVING vs WHERE»](03-sql-aggregation.md#where-vs-having)
+📖 [03-sql-aggregation.md](03-sql-aggregation.md) → [раздел 3 «HAVING», таблица WHERE vs HAVING](03-sql-aggregation.md#where-vs-having)
 </quiz>
 
 <quiz>
@@ -237,7 +237,7 @@
 - [ ] Ошибку
 - [ ] Все заказы
 
-📖 [03-sql-aggregation.md](03-sql-aggregation.md) → [раздел 3 «GROUP BY»](03-sql-aggregation.md#2-group-by)
+📖 [03-sql-aggregation.md](03-sql-aggregation.md) → [раздел 2 «GROUP BY»](03-sql-aggregation.md#2-group-by)
 </quiz>
 
 <quiz>
@@ -259,7 +259,7 @@
 - [ ] `UNIQUE(col)`
 - [ ] `DISTINCT(col)`
 
-📖 [03-sql-aggregation.md](03-sql-aggregation.md) → [раздел 2 «COUNT(*) vs COUNT(col)»](03-sql-aggregation.md#1-агрегатные-функции)
+📖 [03-sql-aggregation.md](03-sql-aggregation.md) → [раздел 1 «Агрегатные функции», строка COUNT(DISTINCT col)](03-sql-aggregation.md#1-агрегатные-функции)
 </quiz>
 
 <quiz>
@@ -281,7 +281,7 @@
 - [ ] Для фильтрации строк
 - [ ] Для ускорения запроса
 
-📖 [03-sql-aggregation.md](03-sql-aggregation.md) → [раздел 8 «Условная агрегация»](03-sql-aggregation.md#условная-агрегация)
+📖 [03-sql-aggregation.md](03-sql-aggregation.md) → [раздел 5 «GROUP BY + JOIN», подраздел «Условная агрегация»](03-sql-aggregation.md#условная-агрегация)
 </quiz>
 
 <quiz>
@@ -292,7 +292,7 @@
 - [ ] `HAVING`
 - [ ] `DISTINCT`
 
-📖 [03-sql-aggregation.md](03-sql-aggregation.md) → [раздел 3 «GROUP BY»](03-sql-aggregation.md#2-group-by)
+📖 [03-sql-aggregation.md](03-sql-aggregation.md) → [раздел 2 «GROUP BY»](03-sql-aggregation.md#2-group-by)
 </quiz>
 
 ---
@@ -309,7 +309,7 @@
 - [ ] Для подсчёта общего количества заказов
 - [ ] Для группировки по пользователю
 
-📖 [04-sql-advanced.md](04-sql-advanced.md) → [раздел 3 «ROW_NUMBER»](04-sql-advanced.md#row-number-нумерация)
+📖 [04-sql-advanced.md](04-sql-advanced.md) → [раздел 3, подраздел «ROW_NUMBER — нумерация»](04-sql-advanced.md#row-number-нумерация)
 </quiz>
 
 <quiz>
@@ -320,7 +320,7 @@
 - [ ] Возвращает первую строку
 - [ ] Возвращает последнюю строку
 
-📖 [04-sql-advanced.md](04-sql-advanced.md) → [раздел 3.4 «LAG / LEAD»](04-sql-advanced.md#lag-lead-соседние-строки)
+📖 [04-sql-advanced.md](04-sql-advanced.md) → [раздел 3, подраздел «LAG / LEAD — соседние строки»](04-sql-advanced.md#lag-lead-соседние-строки)
 </quiz>
 
 <quiz>
@@ -342,7 +342,7 @@
 - [ ] `RANK` работает только с числами
 - [ ] `ROW_NUMBER` медленнее
 
-📖 [04-sql-advanced.md](04-sql-advanced.md) → [раздел 3.3 «RANK / DENSE_RANK»](04-sql-advanced.md#rank-dense-rank)
+📖 [04-sql-advanced.md](04-sql-advanced.md) → [раздел 3, подраздел «RANK / DENSE_RANK»](04-sql-advanced.md#rank-dense-rank)
 </quiz>
 
 <quiz>
@@ -375,8 +375,7 @@
 - [ ] Первое значение
 - [ ] Последнее значение
 
-📖 [04-sql-advanced.md](04-sql-advanced.md) → [раздел 3.4 «SUM / AVG OVER»](04-sql-advanced.md#sum-avg-over)
-</quiz>
+📖 [04-sql-advanced.md](04-sql-advanced.md) → [раздел 3, подраздел «SUM / AVG OVER»](04-sql-advanced.md#sum-avg-over)
 
 <quiz>
 Какой оператор проверяет, что подзапрос возвращает хотя бы одну строку?
@@ -386,7 +385,7 @@
 - [ ] `ANY`
 - [ ] `ALL`
 
-📖 [04-sql-advanced.md](04-sql-advanced.md) → [раздел 1.3 «EXISTS / NOT EXISTS»](04-sql-advanced.md#exists-not-exists)
+📖 [04-sql-advanced.md](04-sql-advanced.md) → [раздел 1, подраздел «EXISTS / NOT EXISTS»](04-sql-advanced.md#exists-not-exists)
 </quiz>
 
 ---
@@ -414,8 +413,7 @@
 - [ ] Устанавливает NULL
 - [ ] Логирует удаление
 
-📖 [10-sql-ddl-dml.md](10-sql-ddl-dml.md) → [раздел 4 «Поведение при удалении родителя»](10-sql-ddl-dml.md#поведение-при-удалении-родителя)
-</quiz>
+📖 [10-sql-ddl-dml.md](10-sql-ddl-dml.md) → [раздел 4, подраздел «Поведение при удалении родителя»](10-sql-ddl-dml.md#поведение-при-удалении-родителя)
 
 <quiz>
 Что означает ACID?
@@ -436,7 +434,7 @@
 - [ ] `MERGE`
 - [ ] `UPSERT`
 
-📖 [10-sql-ddl-dml.md](10-sql-ddl-dml.md) → [раздел 3 «UPSERT»](10-sql-ddl-dml.md#upsert-insert-on-conflict)
+📖 [10-sql-ddl-dml.md](10-sql-ddl-dml.md) → [раздел 3, подраздел «UPSERT (INSERT ... ON CONFLICT)»](10-sql-ddl-dml.md#upsert-insert-on-conflict)
 </quiz>
 
 <quiz>
@@ -447,7 +445,7 @@
 - [x] Обновятся все строки таблицы
 - [ ] Обновится первая строка
 
-📖 [10-sql-ddl-dml.md](10-sql-ddl-dml.md) → [раздел 3 «UPDATE»](10-sql-ddl-dml.md#update)
+📖 [10-sql-ddl-dml.md](10-sql-ddl-dml.md) → [раздел 3, подраздел «UPDATE»](10-sql-ddl-dml.md#update)
 </quiz>
 
 <quiz>
@@ -541,7 +539,7 @@
 - [ ] Когда `%` стоит в конце
 - [ ] Только в MySQL
 
-📖 [11-sql-performance.md](11-sql-performance.md) → [раздел 3.4 «Когда индекс НЕ помогает»](11-sql-performance.md#когда-индекс-не-помогает)
+📖 [11-sql-performance.md](11-sql-performance.md) → [раздел 3, подраздел «Когда индекс НЕ помогает»](11-sql-performance.md#когда-индекс-не-помогает)
 </quiz>
 
 <quiz>
@@ -563,7 +561,7 @@
 - [ ] `deleted`
 - [ ] `archived`
 
-📖 [11-sql-performance.md](11-sql-performance.md) → [раздел 3.3 «Частичный индекс»](11-sql-performance.md#частичный-индекс)
+📖 [11-sql-performance.md](11-sql-performance.md) → [раздел 3, подраздел «Частичный индекс»](11-sql-performance.md#частичный-индекс)
 </quiz>
 
 ---
@@ -591,7 +589,7 @@
 - [ ] Возвращает месяц как число
 - [ ] Удаляет дату
 
-📖 [12-sql-dates.md](12-sql-dates.md) → [раздел 4.3 «Усечение до периода»](12-sql-dates.md#усечение-до-периода)
+📖 [12-sql-dates.md](12-sql-dates.md) → [раздел 4, подраздел «Усечение до периода»](12-sql-dates.md#усечение-до-периода)
 </quiz>
 
 <quiz>
@@ -602,7 +600,7 @@
 - [ ] `SYSDATE`
 - [ ] `GETDATE()`
 
-📖 [12-sql-dates.md](12-sql-dates.md) → [раздел 4.1 «Текущее время»](12-sql-dates.md#текущее-время)
+📖 [12-sql-dates.md](12-sql-dates.md) → [раздел 4, подраздел «Текущее время»](12-sql-dates.md#текущее-время)
 </quiz>
 
 <quiz>
@@ -768,7 +766,7 @@
 - [ ] `ROW_NUMBER`
 - [ ] `DENSE_RANK`
 
-📖 [14-sql-analytics.md](14-sql-analytics.md) → [раздел 2 «NTILE — разбить на группы»](14-sql-analytics.md#ntile-разбить-на-группы)
+📖 [14-sql-analytics.md](14-sql-analytics.md) → [раздел 2, подраздел «NTILE — разбить на группы»](14-sql-analytics.md#ntile-разбить-на-группы)
 </quiz>
 
 <quiz>
@@ -790,7 +788,7 @@
 - [ ] Считают среднее
 - [ ] Работают как `AVG`
 
-📖 [14-sql-analytics.md](14-sql-analytics.md) → [раздел 2.3 «PERCENTILE_CONT vs PERCENTILE_DISC»](14-sql-analytics.md#percentile-cont-vs-percentile-disc)
+📖 [14-sql-analytics.md](14-sql-analytics.md) → [раздел 2, подраздел «PERCENTILE_CONT vs PERCENTILE_DISC»](14-sql-analytics.md#percentile-cont-vs-percentile-disc)
 </quiz>
 
 <quiz>
@@ -829,7 +827,7 @@
 - [x] Конфликт (например, дубль)
 - [ ] Нет прав
 
-📖 [15-api-http-deep.md](15-api-http-deep.md) → [раздел 5 «4xx — ошибка клиента»](15-api-http-deep.md#4xx-ошибка-клиента)
+📖 [15-api-http-deep.md](15-api-http-deep.md) → [раздел 4 «Статус-коды», таблица 4xx](15-api-http-deep.md#4xx-ошибка-клиента)
 </quiz>
 
 <quiz>
@@ -840,7 +838,7 @@
 - [ ] `Accept`
 - [ ] `User-Agent`
 
-📖 [05-api-rest.md](05-api-rest.md) → [раздел 3.2 «REST: основные понятия»](05-api-rest.md#6-структура-запроса)
+📖 [05-api-rest.md](05-api-rest.md) → [раздел 6 «Структура запроса», заголовки запроса](05-api-rest.md#6-структура-запроса)
 </quiz>
 
 <quiz>
@@ -862,7 +860,7 @@
 - [ ] `202`
 - [ ] `204`
 
-📖 [15-api-http-deep.md](15-api-http-deep.md) → [раздел 5 «2xx — успех»](15-api-http-deep.md#2xx-успех)
+📖 [15-api-http-deep.md](15-api-http-deep.md) → [раздел 4 «Статус-коды», таблица 2xx](15-api-http-deep.md#2xx-успех)
 </quiz>
 
 <quiz>
@@ -895,7 +893,7 @@
 - [ ] `Authorization`
 - [ ] `User-Agent`
 
-📖 [15-api-http-deep.md](15-api-http-deep.md) → [раздел 6 «Заголовки»](15-api-http-deep.md#5-заголовки)
+📖 [15-api-http-deep.md](15-api-http-deep.md) → [раздел 5 «Заголовки»](15-api-http-deep.md#5-заголовки)
 </quiz>
 
 ---
@@ -923,7 +921,7 @@
 - [ ] Протокол
 - [ ] Тип БД
 
-📖 [06-api-auth.md](06-api-auth.md) → [раздел 5 «JWT»](06-api-auth.md#5-jwt-json-web-token)
+📖 [06-api-auth.md](06-api-auth.md) → [раздел 5 «JWT (JSON Web Token)»](06-api-auth.md#5-jwt-json-web-token)
 </quiz>
 
 <quiz>
@@ -972,7 +970,7 @@
 
 ---
 
-## API: OpenAPI
+## <a id="api-openapi">API: OpenAPI</a>
 
 📖 **Перечитать:** [07-api-openapi.md](07-api-openapi.md)
 
@@ -1067,7 +1065,7 @@
 - [ ] Очередь для приоритетных сообщений
 - [ ] Очередь для удалённых сообщений
 
-📖 [08-api-integrations.md](08-api-integrations.md) → [раздел 7 «Обработка ошибок»](08-api-integrations.md#7-обработка-ошибок)
+📖 [17-api-idempotency.md](17-api-idempotency.md) → [раздел 8 «Dead Letter Queue (DLQ)»](17-api-idempotency.md#8-dead-letter-queue-dlq)
 </quiz>
 
 <quiz>
@@ -1194,7 +1192,7 @@
 - [ ] `Rate-Limit-Max`
 - [ ] `Limit-Requests`
 
-📖 [15-api-http-deep.md](15-api-http-deep.md) → [раздел 6 «Response headers»](15-api-http-deep.md#response-headers)
+📖 [15-api-http-deep.md](15-api-http-deep.md) → [раздел 5, подраздел «Response headers»](15-api-http-deep.md#response-headers)
 </quiz>
 
 <quiz>
@@ -1205,7 +1203,7 @@
 - [ ] Удаление контента
 - [ ] Кэширование
 
-📖 [15-api-http-deep.md](15-api-http-deep.md) → [раздел 7 «Content Negotiation»](15-api-http-deep.md#6-content-negotiation)
+📖 [15-api-http-deep.md](15-api-http-deep.md) → [раздел 6 «Content Negotiation»](15-api-http-deep.md#6-content-negotiation)
 </quiz>
 
 <quiz>
@@ -1216,7 +1214,7 @@
 - [ ] Пароль
 - [ ] API-ключ
 
-📖 [15-api-http-deep.md](15-api-http-deep.md) → [раздел 6 «Request headers»](15-api-http-deep.md#request-headers)
+📖 [15-api-http-deep.md](15-api-http-deep.md) → [раздел 5, подраздел «Request headers»](15-api-http-deep.md#request-headers)
 </quiz>
 
 ---
@@ -1327,7 +1325,7 @@
 - [x] `500`
 - [ ] `404`
 
-📖 [17-api-idempotency.md](17-api-idempotency.md) → [раздел 5 «Когда повторять»](17-api-idempotency.md#когда-повторять)
+📖 [17-api-idempotency.md](17-api-idempotency.md) → [раздел 5 «Retry-политики», подраздел «Когда повторять»](17-api-idempotency.md#когда-повторять)
 </quiz>
 
 <quiz>
@@ -1387,7 +1385,7 @@
 
 ---
 
-## API: Webhooks
+## <a id="api-webhooks">API: Webhooks</a>
 
 📖 **Перечитать:** [18-api-webhooks-deep.md](18-api-webhooks-deep.md)
 
@@ -1526,7 +1524,7 @@
 - [ ] Формат данных
 - [ ] Тип авторизации
 
-📖 [19-api-messaging.md](19-api-messaging.md) → [раздел 8 «Outbox»](19-api-messaging.md#outbox)
+📖 [19-api-messaging.md](19-api-messaging.md) → [раздел 8 «Паттерны», подраздел «Outbox»](19-api-messaging.md#outbox)
 </quiz>
 
 <quiz>
@@ -1537,7 +1535,7 @@
 - [ ] Протокол
 - [ ] Формат данных
 
-📖 [19-api-messaging.md](19-api-messaging.md) → [раздел 8 «Saga»](19-api-messaging.md#saga)
+📖 [19-api-messaging.md](19-api-messaging.md) → [раздел 8 «Паттерны», подраздел «Saga»](19-api-messaging.md#saga)
 </quiz>
 
 <quiz>
@@ -1548,7 +1546,7 @@
 - [ ] Competing Consumers
 - [ ] DLQ
 
-📖 [19-api-messaging.md](19-api-messaging.md) → [раздел 8 «Pub/Sub»](19-api-messaging.md#pub-sub)
+📖 [19-api-messaging.md](19-api-messaging.md) → [раздел 8 «Паттерны», подраздел «Pub/Sub»](19-api-messaging.md#pub-sub)
 </quiz>
 
 ---
@@ -1620,12 +1618,12 @@
 - [ ] Формат данных
 - [ ] Язык
 
-📖 [20-api-testing.md](20-api-testing.md) → [раздел 3 «Newman»](20-api-testing.md#newman)
+📖 [20-api-testing.md](20-api-testing.md) → [раздел 3 «Postman», подраздел «Newman»](20-api-testing.md#newman)
 </quiz>
 
 ---
 
-## API: GraphQL / gRPC / WebSocket
+## <a id="api-graphql-grpc-websocket">API: GraphQL / gRPC / WebSocket</a>
 
 📖 **Перечитать:** [21-api-graphql-grpc.md](21-api-graphql-grpc.md)
 
@@ -1637,7 +1635,7 @@
 - [ ] GraphQL только для Python
 - [ ] REST быстрее
 
-📖 [21-api-graphql-grpc.md](21-api-graphql-grpc.md) → [раздел 2 «GraphQL»](21-api-graphql-grpc.md#graphql)
+📖 [21-api-graphql-grpc.md](21-api-graphql-grpc.md) → [раздел 2 «GraphQL»](21-api-graphql-grpc.md#2-graphql)
 </quiz>
 
 <quiz>
@@ -1648,7 +1646,7 @@
 - [ ] Формат данных
 - [ ] Тип БД
 
-📖 [21-api-graphql-grpc.md](21-api-graphql-grpc.md) → [раздел 3 «gRPC»](21-api-graphql-grpc.md#grpc)
+📖 [21-api-graphql-grpc.md](21-api-graphql-grpc.md) → [раздел 3 «gRPC»](21-api-graphql-grpc.md#3-grpc)
 </quiz>
 
 <quiz>
@@ -1659,7 +1657,7 @@
 - [ ] HTTP-запрос
 - [ ] Формат данных
 
-📖 [21-api-graphql-grpc.md](21-api-graphql-grpc.md) → [раздел 4 «WebSocket»](21-api-graphql-grpc.md#websocket)
+📖 [21-api-graphql-grpc.md](21-api-graphql-grpc.md) → [раздел 4 «WebSocket»](21-api-graphql-grpc.md#4-websocket)
 </quiz>
 
 <quiz>
@@ -1753,7 +1751,7 @@
 - [ ] Удаление кэша
 - [ ] Тип БД
 
-📖 [22-api-caching.md](22-api-caching.md) → [раздел 8 «Проблемы»](22-api-caching.md#проблемы)
+📖 [22-api-caching.md](22-api-caching.md) → [раздел 8 «Redis», подраздел «Проблемы»](22-api-caching.md#проблемы)
 </quiz>
 
 <quiz>
@@ -1908,7 +1906,7 @@
 - [ ] Через индексы
 - [ ] Через кэш
 
-📖 [24-api-security.md](24-api-security.md) → [раздел 5 «Mass Assignment»](24-api-security.md#mass-assignment)
+📖 [24-api-security.md](24-api-security.md) → [раздел 5 «Защита от атак», подраздел «Mass Assignment»](24-api-security.md#mass-assignment)
 </quiz>
 
 <quiz>
@@ -1930,7 +1928,7 @@
 
 ## <a id="о-тестах">📊 О тестах</a>
 
-**Всего вопросов:** ~140  
+**Всего вопросов:** ~160  
 **Охват:** все 24 учебных файла справочника
 
 ### <a id="как-использовать">Как использовать</a>

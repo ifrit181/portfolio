@@ -1,4 +1,4 @@
-# GraphQL, gRPC, WebSocket
+# <a id="graphql-grpc-websocket">GraphQL, gRPC, WebSocket</a>
 
 ## <a id="содержание">Содержание</a>
 
@@ -20,20 +20,13 @@ REST — не единственный стиль. В разных проект�
 
 ---
 
-## 2. GraphQL
+## <a id="2-graphql">2. GraphQL</a>
 
 **GraphQL** — язык запросов, где клиент сам выбирает поля.
 
 ### <a id="схема">Схема</a>
 
 ```graphql
-type Order {
-  id: ID!
-  status: OrderStatus!
-  total: Float!
-  user: User!
-  items: [OrderItem!]!
-}
 
 enum OrderStatus {
   CREATED
@@ -74,13 +67,17 @@ query {
     "order": {
       "id": "456",
       "status": "PAID",
-      "total": 1990.00,
+      "total": 199000,
       "user": { "name": "Иван", "email": "ivan@example.com" },
       "items": [{ "productId": "1", "quantity": 2 }]
     }
   }
 }
 ```
+> ⚠️ `Float` в GraphQL и `double` в protobuf — числа с плавающей точкой (IEEE 754),
+> для них `0.1 + 0.2 ≠ 0.3`. Деньги передают целым числом минорных единиц
+> (копейки/центы) в `Int`/`int64` — либо строкой. В БД для этого есть `NUMERIC`
+> (см. 10-sql-ddl-dml.md), но через API сумма обычно идёт как целое.
 
 ### <a id="плюсы">Плюсы</a>
 
@@ -106,7 +103,7 @@ query {
 
 ---
 
-## 3. gRPC
+## <a id="3-grpc">3. gRPC</a>
 
 **gRPC** — RPC-фреймворк от Google на HTTP/2 + Protocol Buffers.
 
@@ -124,7 +121,7 @@ service OrderService {
 message Order {
   string id = 1;
   string status = 2;
-  double total = 3;
+  int64 total = 3;  // сумма в копейках
   string user_id = 4;
 }
 
@@ -159,11 +156,11 @@ message CreateOrderRequest {
 
 ---
 
-## 4. WebSocket
+## <a id="4-websocket">4. WebSocket</a>
 
 **WebSocket** — двусторонний канал поверх TCP.
 
-### Handshake
+### <a id="handshake">Handshake</a>
 
 ```http
 GET /ws HTTP/1.1
@@ -208,7 +205,7 @@ Sec-WebSocket-Version: 13
 
 ---
 
-## 5. Server-Sent Events (SSE)
+## <a id="5-server-sent-events-sse">5. Server-Sent Events (SSE)</a>
 
 **SSE** — односторонний поток от сервера к клиенту по HTTP.
 
@@ -245,20 +242,20 @@ data: {"type": "order.shipped", "order_id": 456}
 
 ## <a id="7-что-описывать-в-тз">7. Что описывать в ТЗ</a>
 
-### GraphQL
+### <a id="graphql">GraphQL</a>
 - Типы, поля, обязательность.
 - Queries и mutations.
 - Аргументы и их типы.
 - Ошибки.
 - Лимиты глубины и сложности.
 
-### gRPC
+### <a id="grpc">gRPC</a>
 - Сервисы и методы.
 - Сообщения (.proto).
 - Тип метода (unary / stream).
 - Коды ошибок (`INVALID_ARGUMENT`, `NOT_FOUND`, `UNAVAILABLE`).
 
-### WebSocket
+### <a id="websocket">WebSocket</a>
 - URL подключения.
 - Авторизация.
 - Формат сообщений.
@@ -266,7 +263,7 @@ data: {"type": "order.shipped", "order_id": 456}
 - Heartbeat и reconnect.
 - Обработка ошибок.
 
-### SSE
+### <a id="sse">SSE</a>
 - URL.
 - Формат событий.
 - Reconnect (`Last-Event-ID`).
@@ -334,7 +331,7 @@ service OrderService {
 message Order {
   string id = 1;
   string status = 2;
-  double total = 3;
+  int64 total = 3;  // сумма в копейках
 }
 ```
 

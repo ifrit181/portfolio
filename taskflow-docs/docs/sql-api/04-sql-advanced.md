@@ -46,7 +46,7 @@ FROM users u;
 
 ⚠️ Медленнее, чем JOIN — использовать осторожно.
 
-### EXISTS / NOT EXISTS
+### <a id="exists-not-exists">EXISTS / NOT EXISTS</a>
 
 ```sql
 SELECT u.name
@@ -60,7 +60,7 @@ WHERE EXISTS (
 
 ---
 
-## 2. CTE (WITH)
+## <a id="2-cte-with">2. CTE (WITH)</a>
 
 Common Table Expression — именованный временный набор. Делает сложные запросы читаемыми.
 
@@ -129,7 +129,7 @@ SELECT * FROM ranked WHERE rn = 1;
 | `RANK` | 1, 1, 3 (с пропусками) |
 | `DENSE_RANK` | 1, 1, 2 (без пропусков) |
 
-### SUM / AVG OVER
+### <a id="sum-avg-over">SUM / AVG OVER</a>
 
 ```sql
 SELECT
@@ -156,7 +156,7 @@ FROM orders;
 
 ---
 
-## 4. UNION / UNION ALL
+## <a id="4-union-union-all">4. UNION / UNION ALL</a>
 
 Объединение результатов двух запросов.
 
@@ -179,7 +179,7 @@ SELECT name FROM suppliers;
 
 ---
 
-## 5. CASE
+## <a id="5-case">5. CASE</a>
 
 Условная логика в запросе.
 

@@ -92,9 +92,9 @@ WHERE status = 'active';
 
 ---
 
-## 4. EXPLAIN / EXPLAIN ANALYZE
+## <a id="4-explain-explain-analyze">4. EXPLAIN / EXPLAIN ANALYZE</a>
 
-### EXPLAIN
+### <a id="explain">EXPLAIN</a>
 
 Показывает план без выполнения.
 
@@ -109,7 +109,7 @@ Index Scan using idx_orders_user_id on orders  (cost=0.43..8.45 rows=1 width=64)
   Index Cond: (user_id = 123)
 ```
 
-### EXPLAIN ANALYZE
+### <a id="explain-analyze">EXPLAIN ANALYZE</a>
 
 Выполняет запрос и показывает реальное время.
 

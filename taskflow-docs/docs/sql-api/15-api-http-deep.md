@@ -5,16 +5,15 @@
 1. Зачем аналитику HTTP
 2. Структура HTTP-сообщения
 3. Методы HTTP
-4. Идемпотентность и безопасность методов
-5. Статус-коды
-6. Заголовки
-7. Content Negotiation
-8. Cookies и сессии
-9. CORS
-10. Кэширование
-11. HTTP/1.1 vs HTTP/2 vs HTTP/3
-12. Практика
-13. Чек-лист
+4. Статус-коды
+5. Заголовки
+6. Content Negotiation
+7. Cookies и сессии
+8. CORS
+9. Кэширование
+10. HTTP/1.1 vs HTTP/2 vs HTTP/3
+11. Практика
+12. Чек-лист
 
 ---
 
@@ -84,7 +83,7 @@ Location: /api/v1/orders/456
 **Идемпотентный** = повторный вызов даёт тот же результат.
 **Безопасный** = не меняет состояние.
 
-### PUT vs PATCH
+### <a id="put-vs-patch">PUT vs PATCH</a>
 
 ```http
 PUT /users/123
@@ -148,7 +147,7 @@ PATCH /users/123
 
 ## <a id="5-заголовки">5. Заголовки</a>
 
-### Request headers
+### <a id="request-headers">Request headers</a>
 
 | Заголовок | Назначение |
 |---|---|
@@ -161,7 +160,7 @@ PATCH /users/123
 | `If-None-Match` | Условный GET |
 | `Accept-Language` | Язык ответа |
 
-### Response headers
+### <a id="response-headers">Response headers</a>
 
 | Заголовок | Назначение |
 |---|---|
@@ -176,7 +175,7 @@ PATCH /users/123
 
 ---
 
-## 6. Content Negotiation
+## <a id="6-content-negotiation">6. Content Negotiation</a>
 
 Клиент сообщает, что хочет, через `Accept`. Сервер отвечает в подходящем формате.
 
@@ -209,7 +208,7 @@ Set-Cookie: session_id=abc123; HttpOnly; Secure; SameSite=Lax
 
 ---
 
-## 8. CORS
+## <a id="8-cors">8. CORS</a>
 
 **CORS (Cross-Origin Resource Sharing)** — механизм, разрешающий браузеру обращаться к чужому домену.
 
@@ -238,7 +237,7 @@ Access-Control-Max-Age: 86400
 
 ## <a id="9-кэширование">9. Кэширование</a>
 
-### Cache-Control
+### <a id="cache-control">Cache-Control</a>
 
 ```http
 Cache-Control: no-store
@@ -247,13 +246,13 @@ Cache-Control: max-age=3600, public
 Cache-Control: private, max-age=600
 ```
 
-### ETag + If-None-Match
+### <a id="etag-if-none-match">ETag + If-None-Match</a>
 
 1. Клиент получает ресурс с `ETag: "abc123"`.
 2. При следующем запросе отправляет `If-None-Match: "abc123"`.
 3. Если ресурс не изменился — сервер вернёт `304 Not Modified`.
 
-### Last-Modified + If-Modified-Since
+### <a id="last-modified-if-modified-since">Last-Modified + If-Modified-Since</a>
 
 Аналогично, но по времени.
 

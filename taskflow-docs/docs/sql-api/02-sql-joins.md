@@ -9,8 +9,9 @@
 6. FULL JOIN
 7. CROSS JOIN
 8. SELF JOIN
-9. Типичные ошибки
-10. Практика
+9. JOIN нескольких таблиц
+10. Типичные ошибки
+11. Практика
 
 ---
 
@@ -50,7 +51,7 @@ users                    orders
 
 ---
 
-## 3. INNER JOIN
+## <a id="3-inner-join">3. INNER JOIN</a>
 
 Возвращает только те строки, где есть совпадение в обеих таблицах.
 
@@ -78,7 +79,7 @@ JOIN orders o ON u.id = o.user_id;
 
 ---
 
-## 4. LEFT JOIN
+## <a id="4-left-join">4. LEFT JOIN</a>
 
 Возвращает **все строки из левой таблицы** + совпадения из правой. Если совпадений нет — NULL.
 
@@ -106,7 +107,7 @@ WHERE o.id IS NULL;
 
 ---
 
-## 5. RIGHT JOIN
+## <a id="5-right-join">5. RIGHT JOIN</a>
 
 Зеркальный LEFT JOIN. Возвращает все строки из правой таблицы.
 
@@ -120,7 +121,7 @@ RIGHT JOIN orders o ON u.id = o.user_id;
 
 ---
 
-## 6. FULL JOIN
+## <a id="6-full-join">6. FULL JOIN</a>
 
 Возвращает все строки из обеих таблиц, где нет совпадения — NULL.
 
@@ -150,7 +151,7 @@ WHERE u.id IS NULL OR o.id IS NULL;
 
 ---
 
-## 7. CROSS JOIN
+## <a id="7-cross-join">7. CROSS JOIN</a>
 
 Декартово произведение: каждая строка первой × каждая строка второй.
 
@@ -164,7 +165,7 @@ CROSS JOIN products p;
 
 ---
 
-## 8. SELF JOIN
+## <a id="8-self-join">8. SELF JOIN</a>
 
 JOIN таблицы с самой собой. Нужен для иерархий (сотрудник → руководитель).
 

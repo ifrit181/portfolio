@@ -42,7 +42,7 @@ WHERE status = 'paid';
 
 ---
 
-## 2. GROUP BY
+## <a id="2-group-by">2. GROUP BY</a>
 
 Разбивает строки на группы и применяет агрегат к каждой.
 
@@ -83,7 +83,7 @@ ORDER BY country, users_count DESC;
 
 ---
 
-## 3. HAVING
+## <a id="3-having">3. HAVING</a>
 
 Фильтр **после** группировки (в отличие от WHERE — до).
 
@@ -94,7 +94,7 @@ GROUP BY user_id
 HAVING SUM(amount) > 10000;
 ```
 
-### WHERE vs HAVING
+### <a id="where-vs-having">WHERE vs HAVING</a>
 
 | | WHERE | HAVING |
 |---|---|---|
@@ -126,7 +126,7 @@ FROM → JOIN → WHERE → GROUP BY → HAVING → SELECT → ORDER BY → LIMI
 
 ---
 
-## 5. GROUP BY + JOIN
+## <a id="5-group-by-join">5. GROUP BY + JOIN</a>
 
 ```sql
 SELECT

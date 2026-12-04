@@ -146,7 +146,7 @@ Trace abc123
 
 ---
 
-## 6. SLI, SLO, SLA
+## <a id="6-sli-slo-sla">6. SLI, SLO, SLA</a>
 
 | Понятие | Значение |
 |---|---|
@@ -159,7 +159,7 @@ Trace abc123
 - SLO: < 500 ms в 99% случаев за 30 дней.
 - SLA: < 1000 ms, иначе компенсация.
 
-### Error budget
+### <a id="error-budget">Error budget</a>
 
 Если SLO 99%, то 1% времени — бюджет на ошибки.
 ```

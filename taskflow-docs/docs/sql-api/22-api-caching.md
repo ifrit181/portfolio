@@ -52,7 +52,7 @@
 
 ---
 
-## 4. Cache-Control
+## <a id="4-cache-control">4. Cache-Control</a>
 
 | Директива | Значение |
 |---|---|
@@ -75,7 +75,7 @@ Cache-Control: no-store
 
 ## <a id="5-etag-и-условные-запросы">5. ETag и условные запросы</a>
 
-### ETag
+### <a id="etag">ETag</a>
 
 Сервер вычисляет хэш ресурса и передаёт в заголовке.
 
@@ -87,7 +87,7 @@ ETag: "v1-abc123"
 Cache-Control: public, max-age=60
 ```
 
-### If-None-Match
+### <a id="if-none-match">If-None-Match</a>
 
 Клиент присылает ETag обратно:
 
@@ -100,7 +100,7 @@ HTTP/1.1 304 Not Modified
 
 **Экономия:** не передаётся тело, только заголовки.
 
-### Last-Modified + If-Modified-Since
+### <a id="last-modified-if-modified-since">Last-Modified + If-Modified-Since</a>
 
 Аналог по времени:
 
@@ -129,13 +129,13 @@ If-Modified-Since: Wed, 14 Oct 2026 10:00:00 GMT
 
 ## <a id="7-кэш-на-стороне-сервера">7. Кэш на стороне сервера</a>
 
-### Application cache
+### <a id="application-cache">Application cache</a>
 
 Кэш в памяти приложения (например, `caffeine` в Java).
 
 **Что кэшируют:** справочники, дорогие вычисления.
 
-### Distributed cache
+### <a id="distributed-cache">Distributed cache</a>
 
 Общий кэш между инстансами.
 
@@ -143,7 +143,7 @@ If-Modified-Since: Wed, 14 Oct 2026 10:00:00 GMT
 
 ---
 
-## 8. Redis
+## <a id="8-redis">8. Redis</a>
 
 **Redis** — in-memory хранилище.
 
@@ -157,7 +157,7 @@ If-Modified-Since: Wed, 14 Oct 2026 10:00:00 GMT
 | Set | `SADD tags "sale"` |
 | Sorted Set | `ZADD leaderboard 100 "user1"` |
 
-### TTL
+### <a id="ttl">TTL</a>
 
 ```redis
 SET order:456:status "paid" EX 300

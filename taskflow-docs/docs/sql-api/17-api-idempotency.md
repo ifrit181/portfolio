@@ -35,7 +35,9 @@
 
 Примеры:
 - `GET /orders/1` — сколько ни вызывай, вернёт тот же заказ.
-- `DELETE /orders/1` — второй вызов вернёт `404`, но состояние не изменится.
+- `DELETE /orders/1` — повторный вызов ничего не изменит. Код ответа зависит
+  от API: `404`, `204` или `200` — все они идемпотентны, главное — не менять
+  состояние. В ТЗ это оговаривают явно.
 - `POST /orders` — создаст новый заказ каждый раз. **Не идемпотентно.**
 
 ---
@@ -56,7 +58,7 @@
 
 ---
 
-## 4. Idempotency-Key
+## <a id="4-idempotency-key">4. Idempotency-Key</a>
 
 Клиент генерирует уникальный ключ для операции и передаёт его в заголовке.
 
@@ -132,7 +134,7 @@ Content-Type: application/json
 
 Формула: `delay = base * 2^(attempt - 1)`.
 
-### Jitter
+### <a id="jitter">Jitter</a>
 
 Добавка случайности, чтобы клиенты не били одновременно.
 
@@ -154,7 +156,7 @@ delay = random.uniform(0, base * 2 ** attempt)
 
 ---
 
-## 7. Circuit Breaker
+## <a id="7-circuit-breaker">7. Circuit Breaker</a>
 
 Защита от «долбёжки» неработающего сервиса.
 
@@ -171,7 +173,7 @@ delay = random.uniform(0, base * 2 ** attempt)
 
 ---
 
-## 8. Dead Letter Queue (DLQ)
+## <a id="8-dead-letter-queue-dlq">8. Dead Letter Queue (DLQ)</a>
 
 Очередь для сообщений, которые не удалось обработать после N попыток.
 

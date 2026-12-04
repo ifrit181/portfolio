@@ -35,20 +35,25 @@ SQL — стандарт, но каждая СУБД добавляет своё
 | UPSERT | `ON CONFLICT` | `ON DUPLICATE KEY` | `MERGE` | `MERGE` |
 | Булев тип | `BOOLEAN` | `TINYINT(1)` | `BIT` | ❌ (NUMBER(1)) |
 | JSON | `JSONB` | `JSON` | `NVARCHAR` + функции | `JSON` (12c+) |
-| Схема по умолчанию | `public` | нет | `dbo` | `USER` |
+| Схема по умолчанию | `public` | нет | `dbo` | одноимённая с пользователем |
 
 ---
 
+*Oracle:* схема пользователя по умолчанию носит то же имя, что и его учётная
+запись (пользователь `ANALYST` → схема `ANALYST`). Функция `USER` возвращает
+имя текущего пользователя — сама по себе схемой не является.
+
+
 ## <a id="3-ограничение-строк">3. Ограничение строк</a>
 
-### PostgreSQL / MySQL
+### <a id="postgresql-mysql">PostgreSQL / MySQL</a>
 
 ```sql
 SELECT * FROM orders ORDER BY created_at DESC LIMIT 10;
 SELECT * FROM orders ORDER BY created_at DESC LIMIT 10 OFFSET 20;
 ```
 
-### MS SQL
+### <a id="ms-sql">MS SQL</a>
 
 ```sql
 SELECT TOP 10 * FROM orders ORDER BY created_at DESC;
@@ -59,7 +64,7 @@ ORDER BY created_at DESC
 OFFSET 20 ROWS FETCH NEXT 10 ROWS ONLY;
 ```
 
-### Oracle
+### <a id="oracle">Oracle</a>
 
 ```sql
 SELECT * FROM orders
@@ -216,9 +221,9 @@ SELECT NVL(phone, 'нет') FROM users;
 
 ---
 
-## 7. UPSERT
+## <a id="7-upsert">7. UPSERT</a>
 
-### PostgreSQL
+### <a id="postgresql">PostgreSQL</a>
 
 ```sql
 INSERT INTO orders (external_id, total)
@@ -227,7 +232,7 @@ ON CONFLICT (external_id)
 DO UPDATE SET total = EXCLUDED.total;
 ```
 
-### MySQL
+### <a id="mysql">MySQL</a>
 
 ```sql
 INSERT INTO orders (external_id, total)
@@ -235,7 +240,7 @@ VALUES ('MAG-001', 1000)
 ON DUPLICATE KEY UPDATE total = VALUES(total);
 ```
 
-### MS SQL / Oracle
+### <a id="ms-sql-oracle">MS SQL / Oracle</a>
 
 ```sql
 MERGE INTO orders AS target
@@ -262,9 +267,9 @@ SUM(total)   OVER (ORDER BY created_at)
 
 ---
 
-## 9. JSON
+## <a id="9-json">9. JSON</a>
 
-### PostgreSQL (JSONB)
+### <a id="postgresql-jsonb">PostgreSQL (JSONB)</a>
 
 ```sql
 SELECT data->>'name' FROM events;
@@ -272,7 +277,7 @@ SELECT * FROM events WHERE data @> '{"type": "purchase"}';
 SELECT JSONB_ARRAY_ELEMENTS(items) FROM orders;
 ```
 
-### MySQL (JSON)
+### <a id="mysql-json">MySQL (JSON)</a>
 
 ```sql
 SELECT JSON_EXTRACT(data, '$.name') FROM events;
