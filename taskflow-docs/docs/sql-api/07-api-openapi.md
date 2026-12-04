@@ -144,7 +144,7 @@ components:
 
 ## <a id="5-параметры">5. Параметры</a>
 
-### Path
+### <a id="path">Path</a>
 
 ```yaml
 parameters:
@@ -155,7 +155,7 @@ parameters:
       type: integer
 ```
 
-### Query
+### <a id="query">Query</a>
 
 ```yaml
 parameters:
@@ -178,7 +178,7 @@ parameters:
       maximum: 100
 ```
 
-### Header
+### <a id="header">Header</a>
 
 ```yaml
 parameters:

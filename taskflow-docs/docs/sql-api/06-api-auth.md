@@ -85,7 +85,7 @@ X-API-Key: 5f4dcc3b5aa765d61d8327deb882cf99
 
 ---
 
-## 3. Basic Auth
+## <a id="3-basic-auth">3. Basic Auth</a>
 
 **Basic Auth** — передача логина и пароля в заголовке `Authorization`.
 Логин и пароль объединяются через `:`, кодируются в **base64** и помещаются
@@ -198,7 +198,7 @@ grant_type=client_credentials
 
 ---
 
-## 5. JWT (JSON Web Token)
+## <a id="5-jwt-json-web-token">5. JWT (JSON Web Token)</a>
 
 **JWT** — формат токена, состоящий из трёх частей, разделённых точкой:
 `header.payload.signature`.

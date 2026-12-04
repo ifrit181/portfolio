@@ -45,7 +45,7 @@
 
 ## <a id="3-пагинация">3. Пагинация</a>
 
-### Offset-based
+### <a id="offset-based">Offset-based</a>
 
 ```http
 GET /orders?page=1&limit=20
@@ -68,7 +68,7 @@ GET /orders?offset=40&limit=20
 **Плюсы:** просто, можно прыгать по страницам.
 **Минусы:** при вставке/удалении страницы «сдвигаются».
 
-### Cursor-based
+### <a id="cursor-based">Cursor-based</a>
 
 ```http
 GET /orders?cursor=eyJpZCI6MTIzfQ&limit=20
@@ -220,7 +220,7 @@ GET /orders?sort=-created_at,amount
 
 ## <a id="7-bulk-операции">7. Bulk-операции</a>
 
-### Bulk create
+### <a id="bulk-create">Bulk create</a>
 
 ```http
 POST /api/v1/orders/bulk
@@ -265,7 +265,7 @@ POST /api/v1/orders/bulk
 - срок поддержки старых версий;
 - как мигрировать клиентов.
 
-### Breaking vs non-breaking
+### <a id="breaking-vs-non-breaking">Breaking vs non-breaking</a>
 
 | Изменение | Breaking? |
 |---|---|

@@ -355,7 +355,7 @@ OWASP API Top 10, BOLA / IDOR, RBAC / ABAC, маскирование PII, rate l
 
 ---
 
-# 🔄 Workflow
+# <a id="workflow">🔄 Workflow</a>
 
 ## <a id="09-sql-api-workflow-сквозной-процесс">[09-sql-api-workflow.md](09-sql-api-workflow.md) — Сквозной процесс</a>
 
@@ -551,87 +551,87 @@ Markdown с использованием плагина `mkdocs-quiz`.
 
 # <a id="предметный-указатель">🔍 Предметный указатель</a>
 
-### 0
+### <a id="0">0</a>
 - **Обзор темы** → [00-sql-api-overview.md](00-sql-api-overview.md)
 
-### A
+### <a id="a">A</a>
 - **ACID** → [10-sql-ddl-dml.md](10-sql-ddl-dml.md)
 - **API-ключи** → [06-api-auth.md](06-api-auth.md)
 - **AVG** → [03-sql-aggregation.md](03-sql-aggregation.md)
 
-### B
+### <a id="b">B</a>
 - **Backoff** → [17-api-idempotency.md](17-api-idempotency.md)
 - **BPMN** → [09-sql-api-workflow.md](09-sql-api-workflow.md)
 - **BOLA** → [24-api-security.md](24-api-security.md)
 
-### C
+### <a id="c">C</a>
 - **Cache-Control** → [22-api-caching.md](22-api-caching.md)
 - **CASE** → [04-sql-advanced.md](04-sql-advanced.md)
 - **CORS** → [15-api-http-deep.md](15-api-http-deep.md)
 - **COUNT** → [03-sql-aggregation.md](03-sql-aggregation.md)
 - **CTE** → [04-sql-advanced.md](04-sql-advanced.md)
 
-### D
+### <a id="d">D</a>
 - **DATE_TRUNC** → [12-sql-dates.md](12-sql-dates.md)
 - **DDL** → [10-sql-ddl-dml.md](10-sql-ddl-dml.md)
 - **DELETE** → [10-sql-ddl-dml.md](10-sql-ddl-dml.md)
 - **DLQ** → [17-api-idempotency.md](17-api-idempotency.md), [19-api-messaging.md](19-api-messaging.md)
 - **DML** → [10-sql-ddl-dml.md](10-sql-ddl-dml.md)
 
-### E
+### <a id="e">E</a>
 - **ETag** → [15-api-http-deep.md](15-api-http-deep.md), [22-api-caching.md](22-api-caching.md)
 - **EXPLAIN** → [11-sql-performance.md](11-sql-performance.md)
 - **EXISTS** → [04-sql-advanced.md](04-sql-advanced.md)
 
-### G
+### <a id="g">G</a>
 - **GraphQL** → [21-api-graphql-grpc.md](21-api-graphql-grpc.md)
 - **GROUP BY** → [03-sql-aggregation.md](03-sql-aggregation.md)
 - **gRPC** → [21-api-graphql-grpc.md](21-api-graphql-grpc.md)
 
-### H
+### <a id="h">H</a>
 - **HATEOAS** → [16-api-design-patterns.md](16-api-design-patterns.md)
 - **HAVING** → [03-sql-aggregation.md](03-sql-aggregation.md)
 - **HMAC** → [18-api-webhooks-deep.md](18-api-webhooks-deep.md)
 - **HTTP** → [15-api-http-deep.md](15-api-http-deep.md)
 
-### I
+### <a id="i">I</a>
 - **Idempotency-Key** → [17-api-idempotency.md](17-api-idempotency.md)
 - **INDEX** → [11-sql-performance.md](11-sql-performance.md)
 - **INSERT** → [10-sql-ddl-dml.md](10-sql-ddl-dml.md)
 
-### J
+### <a id="j">J</a>
 - **JOIN** → [02-sql-joins.md](02-sql-joins.md)
 - **JWT** → [06-api-auth.md](06-api-auth.md)
 
-### K
+### <a id="k">K</a>
 - **Kafka** → [19-api-messaging.md](19-api-messaging.md)
 
-### L
+### <a id="l">L</a>
 - **LAG / LEAD** → [04-sql-advanced.md](04-sql-advanced.md)
 - **LEFT JOIN** → [02-sql-joins.md](02-sql-joins.md)
 - **LIMIT** → [01-sql-basics.md](01-sql-basics.md)
 
-### M
+### <a id="m">M</a>
 - **MATERIALIZED VIEW** → [10-sql-ddl-dml.md](10-sql-ddl-dml.md)
 - **MERGE / UPSERT** → [10-sql-ddl-dml.md](10-sql-ddl-dml.md)
 - **Monitoring** → [23-api-monitoring.md](23-api-monitoring.md)
 
-### O
+### <a id="o">O</a>
 - **OAuth 2.0** → [06-api-auth.md](06-api-auth.md)
 - **OpenAPI** → [07-api-openapi.md](07-api-openapi.md)
 - **OWASP API Top 10** → [24-api-security.md](24-api-security.md)
 
-### P
+### <a id="p">P</a>
 - **Pagination** → [16-api-design-patterns.md](16-api-design-patterns.md)
 - **PERCENTILE_CONT** → [14-sql-analytics.md](14-sql-analytics.md)
 - **Postman** → [20-api-testing.md](20-api-testing.md)
 - **PRIMARY KEY** → [10-sql-ddl-dml.md](10-sql-ddl-dml.md)
 - **PUT vs PATCH** → [15-api-http-deep.md](15-api-http-deep.md)
 
-### Q
+### <a id="q">Q</a>
 - **Quiz** → [25-quiz.md](25-quiz.md)
 
-### R
+### <a id="r">R</a>
 - **RabbitMQ** → [19-api-messaging.md](19-api-messaging.md)
 - **Rate limiting** → [24-api-security.md](24-api-security.md)
 - **Retention (SQL)** → [14-sql-analytics.md](14-sql-analytics.md)
@@ -639,26 +639,26 @@ Markdown с использованием плагина `mkdocs-quiz`.
 - **RFM** → [14-sql-analytics.md](14-sql-analytics.md)
 - **ROW_NUMBER** → [04-sql-advanced.md](04-sql-advanced.md)
 
-### S
+### <a id="s">S</a>
 - **SELECT** → [01-sql-basics.md](01-sql-basics.md)
 - **SLI / SLO / SLA** → [23-api-monitoring.md](23-api-monitoring.md)
 - **SSE** → [21-api-graphql-grpc.md](21-api-graphql-grpc.md)
 - **SSRF** → [24-api-security.md](24-api-security.md)
 - **Swagger** → [07-api-openapi.md](07-api-openapi.md)
 
-### T
+### <a id="t">T</a>
 - **TIMESTAMPTZ** → [12-sql-dates.md](12-sql-dates.md)
 - **Transactions** → [10-sql-ddl-dml.md](10-sql-ddl-dml.md)
 
-### U
+### <a id="u">U</a>
 - **UNION** → [04-sql-advanced.md](04-sql-advanced.md)
 - **UPDATE** → [10-sql-ddl-dml.md](10-sql-ddl-dml.md)
 - **UPSERT** → [10-sql-ddl-dml.md](10-sql-ddl-dml.md)
 
-### V
+### <a id="v">V</a>
 - **VIEW** → [10-sql-ddl-dml.md](10-sql-ddl-dml.md)
 
-### W
+### <a id="w">W</a>
 - **Webhook** → [18-api-webhooks-deep.md](18-api-webhooks-deep.md)
 - **WebSocket** → [21-api-graphql-grpc.md](21-api-graphql-grpc.md)
 - **WHERE** → [01-sql-basics.md](01-sql-basics.md)

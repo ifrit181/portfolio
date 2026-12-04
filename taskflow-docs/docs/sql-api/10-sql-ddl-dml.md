@@ -29,11 +29,11 @@
 
 ---
 
-## 2. DDL — Data Definition Language
+## <a id="2-ddl-data-definition-language">2. DDL — Data Definition Language</a>
 
 DDL изменяет **структуру** БД: таблицы, индексы, схемы.
 
-### CREATE TABLE
+### <a id="create-table">CREATE TABLE</a>
 
 ```sql
 CREATE TABLE orders (
@@ -60,7 +60,7 @@ CREATE TABLE orders (
 | `JSONB` | Гибкие структуры |
 | `UUID` | Распределённые ID |
 
-### ALTER TABLE
+### <a id="alter-table">ALTER TABLE</a>
 
 ```sql
 -- добавить поле
@@ -83,7 +83,7 @@ ALTER TABLE orders DROP COLUMN legacy_code;
 - уникальность;
 - как заполнить существующие строки (миграция).
 
-### CREATE INDEX
+### <a id="create-index">CREATE INDEX</a>
 
 ```sql
 CREATE INDEX idx_orders_user_id ON orders(user_id);
@@ -92,7 +92,7 @@ CREATE UNIQUE INDEX uq_orders_external ON orders(external_id);
 
 Индекс ускоряет поиск, но замедляет вставку. Аналитик согласовывает индексы с DBA.
 
-### DROP
+### <a id="drop">DROP</a>
 
 ```sql
 DROP TABLE orders;              -- удалить таблицу
@@ -102,11 +102,11 @@ DROP INDEX idx_orders_user_id;  -- удалить индекс
 
 ---
 
-## 3. DML — Data Manipulation Language
+## <a id="3-dml-data-manipulation-language">3. DML — Data Manipulation Language</a>
 
 DML работает с **данными** внутри таблиц.
 
-### INSERT
+### <a id="insert">INSERT</a>
 
 ```sql
 -- одна строка
@@ -125,7 +125,7 @@ VALUES ('Пётр', 'petr@example.com')
 RETURNING id, created_at;
 ```
 
-### UPDATE
+### <a id="update">UPDATE</a>
 
 ```sql
 -- ⚠️ БЕЗ WHERE обновит ВСЕ строки
@@ -139,13 +139,13 @@ WHERE last_login < '2025-01-01';
 
 **Правило аналитика:** перед `UPDATE`/`DELETE` всегда делайте `SELECT` с тем же `WHERE` — проверьте, сколько строк затронете.
 
-### DELETE
+### <a id="delete">DELETE</a>
 
 ```sql
 DELETE FROM orders WHERE status = 'cancelled' AND created_at < '2025-01-01';
 ```
 
-### UPSERT (INSERT ... ON CONFLICT)
+### <a id="upsert-insert-on-conflict">UPSERT (INSERT ... ON CONFLICT)</a>
 
 Ключевой паттерн для интеграций: если запись есть — обновить, если нет — создать.
 
@@ -215,7 +215,7 @@ COMMIT;  -- зафиксировать
 -- ROLLBACK;  -- откатить при ошибке
 ```
 
-### ACID
+### <a id="acid">ACID</a>
 
 | Свойство | Что означает |
 |---|---|
@@ -286,7 +286,7 @@ REFRESH MATERIALIZED VIEW monthly_revenue;
 
 ## <a id="7-хранимые-процедуры-и-триггеры">7. Хранимые процедуры и триггеры</a>
 
-### PROCEDURE / FUNCTION
+### <a id="procedure-function">PROCEDURE / FUNCTION</a>
 
 ```sql
 CREATE FUNCTION total_revenue(p_user_id BIGINT)
@@ -303,7 +303,7 @@ SELECT total_revenue(123);
 
 **Зачем аналитику:** понимать, есть ли бизнес-логика на стороне БД — она может влиять на данные.
 
-### TRIGGER
+### <a id="trigger">TRIGGER</a>
 
 ```sql
 CREATE TRIGGER trg_orders_updated

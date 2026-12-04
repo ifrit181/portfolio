@@ -128,7 +128,7 @@ compare(expected, signature)
 - Клиент отклоняет события старше N минут.
 - Опционально — nonce.
 
-### HTTPS
+### <a id="https">HTTPS</a>
 
 Только HTTPS. HTTP-эндпоинты не принимаются.
 

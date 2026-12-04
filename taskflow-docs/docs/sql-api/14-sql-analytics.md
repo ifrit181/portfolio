@@ -43,6 +43,12 @@ FROM orders;
 
 **Разница:** при выбросах `AVG` сильно завышен, `MEDIAN` устойчив.
 
+> ⚠️ Агрегатная форма `PERCENTILE_CONT ... WITHIN GROUP` — синтаксис PostgreSQL
+> и Oracle. В MS SQL та же функция доступна только как оконная
+> (`... WITHIN GROUP (ORDER BY total) OVER (PARTITION BY ...)`), а в MySQL
+> её нет вовсе — перцентиль считают через `ROW_NUMBER()`.
+> Подробнее — [13-sql-dialects.md](13-sql-dialects.md).
+
 ### <a id="другие-перцентили">Другие перцентили</a>
 
 ```sql
@@ -120,6 +126,9 @@ SELECT MODE() WITHIN GROUP (ORDER BY status) AS most_common_status
 FROM orders;
 ```
 
+> ⚠️ Как и перцентили — PostgreSQL/Oracle. В MySQL и MS SQL моды в SQL нет,
+> её считают через `COUNT` + `ORDER BY` или оконную функцию `ROW_NUMBER()`.
+
 ---
 
 ## <a id="4-когортный-анализ">4. Когортный анализ</a>
@@ -181,9 +190,9 @@ ORDER BY cohort_month, month_number;
 
 ---
 
-## 5. Retention
+## <a id="5-retention">5. Retention</a>
 
-### D1 / D7 / D30
+### <a id="d1-d7-d30">D1 / D7 / D30</a>
 
 ```sql
 WITH first_visit AS (
@@ -203,7 +212,7 @@ GROUP BY fv.first_day
 ORDER BY fv.first_day;
 ```
 
-### Retention rate
+### <a id="retention-rate">Retention rate</a>
 
 ```sql
 WITH first_visit AS (

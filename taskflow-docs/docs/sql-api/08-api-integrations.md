@@ -59,7 +59,7 @@ Producer → Очередь → Consumer
 
 ---
 
-## 4. Webhooks
+## <a id="4-webhooks">4. Webhooks</a>
 
 **Webhook** — обратный вызов. Система A подписывается, система B присылает событие.
 

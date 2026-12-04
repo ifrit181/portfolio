@@ -25,7 +25,7 @@
 
 ---
 
-## 2. OWASP API Top 10
+## <a id="2-owasp-api-top-10">2. OWASP API Top 10</a>
 
 | # | Уязвимость | Что это |
 |---|---|---|
@@ -110,7 +110,7 @@ Authorization: Bearer <token>
 | **Replay** | Таймстамп + nonce |
 | **Brute force** | Rate limiting, CAPTCHA |
 
-### Mass Assignment
+### <a id="mass-assignment">Mass Assignment</a>
 
 **Плохо:** клиент может передать `"role": "admin"`.
 
@@ -120,14 +120,14 @@ Authorization: Bearer <token>
 ```
 Только разрешённые поля. Сервер сам устанавливает роль.
 
-### SSRF
+### <a id="ssrf">SSRF</a>
 
 **Плохо:** API принимает URL и делает запрос куда угодно.
 **Хорошо:** whitelist доменов, запрет `localhost`, `169.254.0.0/16`, `10.0.0.0/8`.
 
 ---
 
-## 6. Rate limiting
+## <a id="6-rate-limiting">6. Rate limiting</a>
 
 ### <a id="алгоритмы">Алгоритмы</a>
 

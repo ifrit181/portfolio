@@ -58,7 +58,7 @@ Producer → [Очередь] → Consumer
 
 ---
 
-## 4. Kafka
+## <a id="4-kafka">4. Kafka</a>
 
 **Kafka** — распределённый лог событий.
 
@@ -108,7 +108,7 @@ Producer → [Очередь] → Consumer
 
 ---
 
-## 5. RabbitMQ
+## <a id="5-rabbitmq">5. RabbitMQ</a>
 
 **RabbitMQ** — классический брокер сообщений.
 
@@ -146,7 +146,7 @@ Producer → [Очередь] → Consumer
 
 ---
 
-## 6. AWS SQS / SNS
+## <a id="6-aws-sqs-sns">6. AWS SQS / SNS</a>
 
 | | SQS | SNS |
 |---|---|---|
@@ -176,7 +176,7 @@ Producer → [Очередь] → Consumer
 
 ## <a id="8-паттерны">8. Паттерны</a>
 
-### Point-to-Point
+### <a id="point-to-point">Point-to-Point</a>
 
 Одно сообщение → один consumer.
 
@@ -192,7 +192,7 @@ Producer → Queue → Consumer
 Producer → Topic → [Consumer A, Consumer B, Consumer C]
 ```
 
-### Competing Consumers
+### <a id="competing-consumers">Competing Consumers</a>
 
 Несколько consumer'ов одной группы читают из одной очереди.
 
@@ -200,15 +200,15 @@ Producer → Topic → [Consumer A, Consumer B, Consumer C]
 Producer → Queue → [Consumer 1, Consumer 2, Consumer 3]
 ```
 
-### Dead Letter Queue
+### <a id="dead-letter-queue">Dead Letter Queue</a>
 
 Сообщения, не обработанные после N попыток, идут в DLQ.
 
-### Saga
+### <a id="saga">Saga</a>
 
 Распределённая транзакция через последовательность событий.
 
-### Outbox
+### <a id="outbox">Outbox</a>
 
 Запись в БД + публикация события атомарно:
 1. Транзакция: `INSERT INTO orders` + `INSERT INTO outbox`.

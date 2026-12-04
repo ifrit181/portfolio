@@ -42,7 +42,7 @@
 
 ---
 
-## 3. Postman
+## <a id="3-postman">3. Postman</a>
 
 **Postman** — инструмент для отправки HTTP-запросов и тестирования API.
 
@@ -58,7 +58,7 @@ Orders API
 └── Delete order
 ```
 
-### Environments
+### <a id="environments">Environments</a>
 
 Разные окружения — разные переменные:
 ```
@@ -66,7 +66,7 @@ Orders API
 {{token}} = <access_token>
 ```
 
-### Pre-request script
+### <a id="pre-request-script">Pre-request script</a>
 
 ```javascript
 // получить токен перед запросом
@@ -79,7 +79,7 @@ pm.sendRequest({
 });
 ```
 
-### Tests (assertions)
+### <a id="tests-assertions">Tests (assertions)</a>
 
 ```javascript
 pm.test("Status 201", () => pm.response.to.have.status(201));
@@ -91,11 +91,11 @@ pm.test("Response time < 500ms", () => {
 });
 ```
 
-### Runner
+### <a id="runner">Runner</a>
 
 Запуск всей коллекции сразу, с отчётом.
 
-### Newman
+### <a id="newman">Newman</a>
 
 CLI-версия Postman для CI/CD:
 ```bash
@@ -104,11 +104,11 @@ newman run collection.json -e env.json
 
 ---
 
-## 4. Contract testing
+## <a id="4-contract-testing">4. Contract testing</a>
 
 **Цель:** убедиться, что клиент и сервер соблюдают контракт.
 
-### Pact
+### <a id="pact">Pact</a>
 
 Клиент пишет ожидания («pact»), сервер проверяет.
 

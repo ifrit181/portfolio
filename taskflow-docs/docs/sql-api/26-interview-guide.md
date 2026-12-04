@@ -83,7 +83,7 @@
 
 ---
 
-## 4. SQL
+## <a id="4-sql">4. SQL</a>
 
 📖 Подробнее: [01-sql-basics.md](01-sql-basics.md), [02-sql-joins.md](02-sql-joins.md),
 [03-sql-aggregation.md](03-sql-aggregation.md), [04-sql-advanced.md](04-sql-advanced.md)
@@ -124,7 +124,7 @@
 
 ---
 
-## 5. API
+## <a id="5-api">5. API</a>
 
 📖 Подробнее: [05-api-rest.md](05-api-rest.md), [06-api-auth.md](06-api-auth.md),
 [15-api-http-deep.md](15-api-http-deep.md), [16-api-design-patterns.md](16-api-design-patterns.md)
